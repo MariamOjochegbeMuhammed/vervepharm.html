@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420" role="img" aria-labelledby="title desc">
+  <title id="title">Immune support vitamins</title>
+  <desc id="desc">Illustration of vitamin capsules and a supplement bottle</desc>
+  <rect width="600" height="420" fill="#eff8f5"/>
+  <circle cx="465" cy="94" r="115" fill="#d9eee8"/>
+  <circle cx="109" cy="348" r="105" fill="#e1f1ec"/>
+  <rect x="202" y="118" width="164" height="225" rx="24" fill="#fff" stroke="#115e59" stroke-width="8"/>
+  <rect x="225" y="84" width="118" height="44" rx="10" fill="#115e59"/>
+  <rect x="223" y="194" width="122" height="86" rx="12" fill="#ccfbf1"/>
+  <path d="M253 225h62M253 246h42" stroke="#115e59" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="416" cy="282" r="49" fill="#f97316"/>
+  <path d="M392 282a24 24 0 0 1 48 0v0a24 24 0 0 1-48 0Z" fill="#fff" opacity=".92"/>
+  <path d="M392 282h48" stroke="#f97316" stroke-width="3"/>
+  <circle cx="159" cy="168" r="30" fill="#f97316"/>
+  <path d="M145 168a14 14 0 0 1 28 0v0a14 14 0 0 1-28 0Z" fill="#fff" opacity=".92"/>
+  <path d="M145 168h28" stroke="#f97316" stroke-width="2"/>
+  <path d="M435 130v-44m-22 22h44" stroke="#115e59" stroke-width="9" stroke-linecap="round"/>
+</svg>

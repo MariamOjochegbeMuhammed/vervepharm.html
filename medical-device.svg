@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420" role="img" aria-labelledby="title desc">
+  <title id="title">Digital blood pressure monitor</title>
+  <desc id="desc">Illustration of a home blood pressure monitor and cuff</desc>
+  <rect width="600" height="420" fill="#eaf6f3"/>
+  <circle cx="477" cy="88" r="95" fill="#d9eee8"/>
+  <circle cx="111" cy="344" r="110" fill="#dff1ed"/>
+  <path d="M92 271c44-86 106-110 172-105" fill="none" stroke="#115e59" stroke-width="24" stroke-linecap="round"/>
+  <rect x="239" y="83" width="205" height="252" rx="28" fill="#fff" stroke="#115e59" stroke-width="9"/>
+  <rect x="264" y="109" width="155" height="111" rx="13" fill="#d9eee8"/>
+  <path d="M286 184h34l15-40 23 62 17-40h26" fill="none" stroke="#f97316" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="340" cy="273" r="31" fill="#115e59"/>
+  <circle cx="340" cy="273" r="12" fill="#ccfbf1"/>
+  <rect x="78" y="228" width="104" height="111" rx="17" fill="#115e59"/>
+  <rect x="91" y="244" width="78" height="15" rx="7" fill="#ccfbf1"/>
+  <path d="M112 280h37M112 297h37M112 314h23" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+</svg>
